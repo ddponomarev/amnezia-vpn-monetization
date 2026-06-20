@@ -1,0 +1,19 @@
+# Secrets and local files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.conf
+*.vpn
+*backup*
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
